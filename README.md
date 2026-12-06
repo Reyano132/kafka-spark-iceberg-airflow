@@ -112,7 +112,7 @@ flowchart LR
 **Requirements:** Docker Desktop with at least **6 GB** of memory, and about 6 GB of disk for images.
 
 ```bash
-git clone https://github.com/<your-user>/kafka-spark-iceberg-airflow.git
+git clone https://github.com/Reyano132/kafka-spark-iceberg-airflow.git
 cd kafka-spark-iceberg-airflow
 docker compose up -d --build
 ```
